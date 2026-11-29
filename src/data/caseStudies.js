@@ -20,7 +20,7 @@ export const caseStudies = [
             { label: 'Utagawa Kuniyoshi', href: 'https://www.roningallery.com/artists/Kuniyoshi' },
         ],
         images: [
-            { src: '/images/earthspider.png', alt: 'Triptych print of warriors and a swarm of monsters' },
+            { src: `${import.meta.env.BASE_URL}images/earthspider.png`, alt: 'Triptych print of warriors and a swarm of monsters' },
         ],
     },
     {
@@ -39,7 +39,7 @@ export const caseStudies = [
         ],
         stories: ['Banned subjects, disguised'],
         topics: ['Kabuki actor prints', 'Caricature', 'Censorship'],
-        images: [{ src: '/images/scribblings.jpg', alt: 'Wall of loosely sketched caricatures of kabuki actors' }],
+        images: [{ src: `${import.meta.env.BASE_URL}images/scribblings.jpg`, alt: 'Wall of loosely sketched caricatures of kabuki actors' }],
     },
     {
         slug: 'sparrows',
@@ -57,7 +57,7 @@ export const caseStudies = [
         ],
         stories: ['Banned subjects, disguised'],
         topics: ['Yoshiwara', 'Anthropomorphism', 'Censorship'],
-        images: [{ src: '/images/sparrows.jpg', alt: 'Sparrows dressed as courtesans seated behind a lattice while sparrow customers look in' }],
+        images: [{ src: `${import.meta.env.BASE_URL}images/sparrows.jpg`, alt: 'Sparrows dressed as courtesans seated behind a lattice while sparrow customers look in' }],
     },
     {
         slug: 'otsu',
@@ -75,6 +75,6 @@ export const caseStudies = [
         ],
         stories: ['Banned subjects, disguised'],
         topics: ['Ōtsu-e', 'Kabuki', 'Censorship'],
-        images: [{ src: '/images/otsu.jpg', alt: 'Colorful folk-painting figures stepping out of their paintings' }],
+        images: [{ src: `${import.meta.env.BASE_URL}images/otsu.jpg`, alt: 'Colorful folk-painting figures stepping out of their paintings' }],
     },
 ]

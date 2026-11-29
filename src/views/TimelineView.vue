@@ -6,8 +6,8 @@ const events = [
   { year: '1765', title: 'Event', text: 'Little description of what happened at this time' },
   { year: '1841', title: 'Event', text: 'Little description of what happened at this time' },
   { year: '1842', title: 'Event', text: 'Little description of what happened at this time' },
-  { year: '1843', title: 'Event', text: 'Little description of what happened at this time', image: '/images/timeline-1.jpg', side: 'top' },
-  { year: '1843–1844', title: 'Event', text: 'Little description of what happened at this time', image: '/images/timeline-2.jpg', side: 'bottom' },
+  { year: '1843', title: 'Event', text: 'Little description of what happened at this time', image: `${import.meta.env.BASE_URL}images/timeline-1.jpg`, side: 'top' },
+  { year: '1843–1844', title: 'Event', text: 'Little description of what happened at this time', image: `${import.meta.env.BASE_URL}images/timeline-2.jpg`, side: 'bottom' },
   { year: '1853', title: 'Event', text: 'Little description of what happened at this time' },
   { year: '1868', title: 'Event', text: 'Little description of what happened at this time' },
 ]

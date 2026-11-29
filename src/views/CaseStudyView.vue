@@ -70,9 +70,6 @@ const browse = [{ label: 'Timeline', to: '/timeline' }]
 .study-title {
   font-size: clamp(2rem, 3.4vw, 2.75rem);
   line-height: 1.12;
-  /* For the exact Guernica look, uncomment these two lines:
-  font-family: var(--sans);
-  font-weight: 700; */
 }
 
 /* ---------- Text beside image ---------- */

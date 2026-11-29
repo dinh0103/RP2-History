@@ -22,7 +22,7 @@ const sections = [
         caption: 'Kitagawa Utamaro, from The Cultivation of Brocade Prints, about 1803. Museum of Fine Arts, Boston.',
       },
       {
-        src: '/images/history-3.jpg',
+        src: `${import.meta.env.BASE_URL}images/history-3.jpg`,
         alt: 'Women at a print shop where prints hang on lines beneath the shop curtain',
         caption: 'Ochiai Yoshiiku, Souvenirs of Edo: Illustrated Prints Store, 1861. Tokyo Metropolitan Library.',
       },
@@ -37,7 +37,7 @@ const sections = [
     ],
     images: [
       {
-        src: '/images/history-2.jpg',
+        src: `${import.meta.env.BASE_URL}images/history-2.jpg`,
         alt: 'Customers browsing picture books and prints at a publisher’s shop front',
         caption: 'Katsushika Hokusai, Picture Print Shop, 1802. Tokyo Metropolitan Library.',
       },
@@ -54,7 +54,7 @@ const sections = [
     // When you have a picture, remove the // marks:
     // images: [
     //   {
-    //     src: '/images/history-4.jpg',
+    //     src: `${import.meta.env.BASE_URL}images/history-4.jpg`,
     //     alt: 'Kabuki actor portrait woodblock print of the kind banned in 1842',
     //     caption: '[Artist, title, date. Museum.]',
     //   },
@@ -68,7 +68,7 @@ const sections = [
     ],
     // images: [
     //   {
-    //     src: '/images/history-5.jpg',
+    //     src: `${import.meta.env.BASE_URL}images/history-5.jpg`,
     //     alt: 'Detail of a Kuniyoshi print in which folk-painting figures step out of their paintings',
     //     caption: 'Detail, Utagawa Kuniyoshi, The Extraordinary Phenomenon of the Popular Otsu Picture. Art Institute of Chicago.',
     //   },
