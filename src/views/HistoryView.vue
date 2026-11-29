@@ -17,7 +17,7 @@ const sections = [
     ],
     images: [
       {
-        src: '/images/history-1.jpg',
+        src: `${import.meta.env.BASE_URL}images/history-1.jpg`,
         alt: 'Triptych showing prints being printed, displayed and sold in a publisher’s shop',
         caption: 'Kitagawa Utamaro, from The Cultivation of Brocade Prints, about 1803. Museum of Fine Arts, Boston.',
       },

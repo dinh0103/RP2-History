@@ -5,8 +5,8 @@ const hero = {
   // One image = a still. Several = a slideshow with arrows.
   // focus is the part of the image to keep in view: '50% 30%' = centered, a bit above the middle.
   images: [
-    { src: '/images/earthspider.png', alt: 'Triptych print of warriors and a swarm of monsters', focus: '50% 25%' },
-    // { src: '/images/scribblings.jpg', alt: 'Caricatures of kabuki actors on a wall', focus: '50% 30%' },
+    { src: `${import.meta.env.BASE_URL}images/earthspider.png`, alt: 'Triptych print of warriors and a swarm of monsters', focus: '50% 25%' },
+    // { src: `${import.meta.env.BASE_URL}images/scribblings.jpg`, alt: 'Caricatures of kabuki actors on a wall', focus: '50% 30%' },
   ],
   question: 'How did government censorship shape visual communication in Edo-period Japanese print design?',
   heading: 'Introduction',
@@ -23,10 +23,10 @@ const prev = () => (slide.value = (slide.value - 1 + hero.images.length) % hero.
 const sectionTitle = 'Reading the Prints'
 
 const caseStudies = [
-  { slug: 'earth-spider', title: 'The Earth Spider Generates Monsters', description: '1843', image: '/images/earthspider.png', zoom: 1.3, focus: '50% 30%' },
-  { slug: 'scribblings', title: 'Scribblings on the Storehouse Wall', description: 'c. 1847–1848', image: '/images/scribblings.jpg', zoom: 1, focus: '50% 50%' },
-  { slug: 'sparrows', title: 'Village Sparrows: Temporary Shelter in the Nest', description: '1846', image: '/images/sparrows.jpg', zoom: 1.3, focus: '50% 70%' },
-  { slug: 'otsu', title: 'The Amazing Phenomenon of Popular Otsu-e Paintings', description: '1847–1852', image: '/images/otsu.jpg', zoom: 1.3, focus: '52% 5%' },
+  { slug: 'earth-spider', title: 'The Earth Spider Generates Monsters', description: '1843', image: `${import.meta.env.BASE_URL}images/earthspider.png`, zoom: 1.3, focus: '50% 30%' },
+  { slug: 'scribblings', title: 'Scribblings on the Storehouse Wall', description: 'c. 1847–1848', image: `${import.meta.env.BASE_URL}images/scribblings.jpg`, zoom: 1, focus: '50% 50%' },
+  { slug: 'sparrows', title: 'Village Sparrows: Temporary Shelter in the Nest', description: '1846', image: `${import.meta.env.BASE_URL}images/sparrows.jpg`, zoom: 1.3, focus: '50% 70%' },
+  { slug: 'otsu', title: 'The Amazing Phenomenon of Popular Otsu-e Paintings', description: '1847–1852', image: `${import.meta.env.BASE_URL}images/otsu.jpg`, zoom: 1.3, focus: '52% 5%' },
 ]
 
 const casesSection = ref(null)
