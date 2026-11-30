@@ -72,7 +72,6 @@ function toParts(text) {
   <article class="sources">
     <header class="sources-intro">
       <h1>Sources</h1>
-      <p>{{ intro }}</p>
     </header>
 
     <ul class="refs">
@@ -100,8 +99,7 @@ function toParts(text) {
 }
 
 .sources-intro {
-  max-width: 40rem;
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
 }
 
 .sources-intro h1 {

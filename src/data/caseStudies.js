@@ -15,9 +15,15 @@ export const caseStudies = [
         ],
         stories: ['Political allegory'],
         topics: [
-            { label: 'Tenpō Reforms', href: 'https://en.wikipedia.org/wiki/Tenp%C5%8D_Reforms' },
-            { label: 'Political satire', href: 'https://en.wikipedia.org/wiki/Political_satire' },
-            { label: 'Utagawa Kuniyoshi', href: 'https://www.roningallery.com/artists/Kuniyoshi' },
+            { label: 'Tenpō Reforms', to: '/history' },
+            'Political satire',
+            'Utagawa Kuniyoshi',
+        ],
+        records: [
+            { label: 'Seattle Art Museum', href: 'https://art.seattleartmuseum.org/objects/42435' },
+            { label: 'The Ringling', href: 'https://emuseum.ringling.org/objects/110509/the-earth-spider-generates-monsters-at-the-mansion-of-lord-m' },
+            { label: 'British Museum', href: 'https://www.britishmuseum.org/collection/object/A_2008-3037-20906' },
+            { label: 'Ashmolean Museum', href: 'https://jameelcentre.ashmolean.org/collection/921/object/12959' },
         ],
         images: [
             { src: `${import.meta.env.BASE_URL}images/earthspider.png`, alt: 'Triptych print of warriors and a swarm of monsters' },
@@ -38,7 +44,17 @@ export const caseStudies = [
             { label: 'Strategy', value: 'Pretend graffiti and visual puns' },
         ],
         stories: ['Banned subjects, disguised'],
-        topics: ['Kabuki actor prints', 'Caricature', 'Censorship'],
+        topics: [
+            { label: 'Kabuki actor prints', to: '/history' },
+            'Caricature',
+            { label: 'Censorship', to: '/history' },
+        ],
+        records: [
+            { label: 'Brooklyn Museum', href: 'https://www.brooklynmuseum.org/objects/223083' },
+            { label: 'RISD Museum', href: 'https://risdmuseum.org/art-design/collection/scribblings-storehouse-wall-hebaozangbinomutashu-nitakaragura-kabe-no' },
+            { label: 'Pulitzer Arts Foundation', href: 'https://pulitzerarts.org/feature/kuniyoshi-scribblings-on-the-storehouse-wall/' },
+            { label: 'The Japan Times', href: 'https://www.japantimes.co.jp/culture/2010/04/02/arts/getting-round-the-censors-can-make-art-even-more-creative' },
+        ],
         images: [{ src: `${import.meta.env.BASE_URL}images/scribblings.jpg`, alt: 'Wall of loosely sketched caricatures of kabuki actors' }],
     },
     {
@@ -56,7 +72,16 @@ export const caseStudies = [
             { label: 'Strategy', value: 'Animals standing in for people' },
         ],
         stories: ['Banned subjects, disguised'],
-        topics: ['Yoshiwara', 'Anthropomorphism', 'Censorship'],
+        topics: [
+            { label: 'Yoshiwara', to: '/history' },
+            'Anthropomorphism',
+            { label: 'Censorship', to: '/history' },
+        ],
+        records: [
+            { label: 'British Museum', href: 'https://www.britishmuseum.org/collection/object/A_2008-3037-19507' },
+            { label: 'Fuji Art Museum', href: 'https://www.fujibi.or.jp/en/collection/artwork/09737' },
+            { label: 'Google Arts & Culture', href: 'https://artsandculture.google.com/asset/the-yoshiwara-sparrows-temporary-nest-utagawa-kuniyoshi/bQEB0EGGPiNoMw' },
+        ],
         images: [{ src: `${import.meta.env.BASE_URL}images/sparrows.jpg`, alt: 'Sparrows dressed as courtesans seated behind a lattice while sparrow customers look in' }],
     },
     {
@@ -74,7 +99,15 @@ export const caseStudies = [
             { label: 'Strategy', value: 'A folk-painting fantasy with theatrical hints' },
         ],
         stories: ['Banned subjects, disguised'],
-        topics: ['Ōtsu-e', 'Kabuki', 'Censorship'],
+        topics: [
+            'Ōtsu-e',
+            'Kabuki',
+            { label: 'Censorship', to: '/history' },
+        ],
+        records: [
+            { label: 'Art Institute of Chicago', href: 'https://www.artic.edu/artworks/92270/the-extraordinary-phenomenon-of-the-popular-otsu-picture-tokini-otsue-kidai-no-maremono' },
+            { label: 'Minneapolis Institute of Art', href: 'https://collections.artsmia.org/art/80936' },
+        ],
         images: [{ src: `${import.meta.env.BASE_URL}images/otsu.jpg`, alt: 'Colorful folk-painting figures stepping out of their paintings' }],
     },
 ]
