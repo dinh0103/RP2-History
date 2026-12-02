@@ -1,7 +1,6 @@
 <script setup>
-// One reference per string, in APA format.
-// *Asterisks* make italics, and any web address becomes a link.
-// Entries in `references` SHOW on the page, sorted alphabetically.
+// APA references. *Asterisks* make italics, and any web address becomes a link.
+// Entries in `references` are complete and SHOW on the page, sorted alphabetically.
 const references = [
   // ---- Images used on the site ----
   `Hiroshige, U. (ca. 1839–1842). *Cherry blossom time at Naka-no-chō in the Yoshiwara, from the series Famous places in Edo (Edo meisho)* [Woodblock print]. Museum of Fine Arts, Boston, MA, United States. https://collections.mfa.org/objects/257510`,
@@ -12,57 +11,46 @@ const references = [
   `Japanese Architecture and Art Net Users System. (n.d.). *Aratame-in 改印*. https://projects.mcah.columbia.edu/jaanus/record/aratamein`,
   `Japanese Architecture and Art Net Users System. (n.d.). *Kiwame-in 極印*. https://aisf.or.jp/~jaanus/deta/k/kiwamein.htm`,
   `R., N. (2024, February 27). *Japanese ukiyo-e prints in the Print and Picture Collection* [Blog post]. Free Library of Philadelphia. https://libwww.freelibrary.org/blog/post/5250`,
+  `Tothill, V. K. (2018). Yōsan-e and the aesthetics of post-Tenpō Reforms era sericulture prints. *Art Research, 18*, 61–85. https://www.arc.ritsumei.ac.jp/download/AR_vol18_tothill.pdf`,
+  `Tothill, V. K. (2019–2020). Lessons for women: Woodblock prints of the Tenpō Reforms era [Summary of doctoral dissertation]. *Asia-Japan Research Academic Bulletin, 1*. https://www.ritsumei.ac.jp/file.jsp?id=497369`,
+  `Stevens, R. (2023, June 26). The forbidden ukiyo-e of Edo Japan. *TheCollector*. https://www.thecollector.com/ukiyo-e-censorship/`,
 
   // ---- Case studies ----
+  `Kuniyoshi, U. (1843). *The Earth Spider conjures up demons at the mansion of Minamoto Yorimitsu* [Color woodblock print, ōban tate-e triptych]. Seattle Art Museum, Seattle, WA, United States. https://art.seattleartmuseum.org/objects/42435`,
+  `Kuniyoshi, U. (1843). *The Earth Spider generates monsters at the mansion of Lord Minamoto Yorimitsu* [Woodblock print]. John and Mable Ringling Museum of Art, Sarasota, FL, United States. https://emuseum.ringling.org/objects/110509/the-earth-spider-generates-monsters-at-the-mansion-of-lord-m`,
   `Kuniyoshi, U. (ca. 1847–1848). *Scribblings on the storehouse wall* [Woodblock print]. RISD Museum, Providence, RI, United States. https://risdmuseum.org/art-design/collection/scribblings-storehouse-wall-hebaozangbinomutashu-nitakaragura-kabe-no`,
   `Kuniyoshi, U. (1848). *Popular Ōtsu-e phenomenon* [Woodblock print]. Minneapolis Institute of Art, Minneapolis, MN, United States. https://collections.artsmia.org/art/80936`,
 ]
 
-// NOT shown on the page. Each of these needs the details in [square brackets]
-// looked up from the page itself. Once an entry is complete and you have
-// opened the source and checked it, cut it from here and paste it into
-// `references` above.
+// NOT shown on the page. Still to finish: open each source, fill in the
+// [brackets], then cut the entry up into `references` above.
 const toFill = [
-  // History text
-  `Tothill, V. K. ([year]). *Lessons for women: Woodblock prints of the Tenpō Reforms era* [Doctoral thesis summary, Ritsumeikan University]. https://ritsumei.repo.nii.ac.jp/record/10490/files/k_1265_youshi_e.pdf`,
-  `Tothill, V. K. ([year]). Post-Tenpō Reforms era sericulture prints. *Art Research, 18*, [pages]. https://www.arc.ritsumei.ac.jp/download/AR_vol18_tothill.pdf`,
-  `[Author]. ([Year, Month Day]). *The forbidden ukiyo-e of Edo Japan*. The Collector. https://www.thecollector.com/ukiyo-e-censorship/`,
-  `[Author]. ([Year]). [Title of paper]. *[Journal, volume]*, [pages]. https://nichibun.repo.nii.ac.jp/record/169/files/JN2605.pdf`,
   `[Author]. ([Year]). *Utagawa Kuniyoshi*. Nationalmuseum. https://collection.nationalmuseum.se/sv/artists/artist/20802`,
-  `Asia Society. (n.d.). *[Page title]*. https://sites.asiasociety.org/education/AsianArt/slideshow19.htm`,
-
-  // Timeline
-  `Encyclopaedia Britannica. (n.d.). *Nishiki-e*. https://www.britannica.com/art/nishiki-e`,
-  `Japanese Architecture and Art Net Users System. (n.d.). *Nishiki-e 錦絵*. https://projects.mcah.columbia.edu/jaanus/node/2097`,
-  `RISD Museum. (n.d.). *Process and function*. https://risdmuseum.org/exhibitions-events/exhibitions/process-and-function?page=1`,
-  `Shunshō, K. (ca. 1790). *Actor Nakamura Nakazō I as Kakogawa Honzō* [Woodblock print]. Museum of Fine Arts, Boston, MA, United States. https://collections.mfa.org/objects/231833`,
-  `[Author]. ([Year, Month Day]). [Article title]. *Nippon.com*. https://www.nippon.com/en/japan-topics/b11602/`,
-  `Encyclopaedia Britannica. (n.d.). *Mizuno Tadakuni*. https://www.britannica.com/print/article/386552`,
-
-  // The Earth Spider
-  `Kuniyoshi, U. ([year]). *The Earth Spider conjures up demons at the mansion of Minamoto Yorimitsu* [Woodblock print]. Seattle Art Museum, Seattle, WA, United States. https://art.seattleartmuseum.org/objects/42435`,
-  `Kuniyoshi, U. ([year]). *[Title]* [Woodblock print]. John and Mable Ringling Museum of Art, Sarasota, FL, United States. https://emuseum.ringling.org/objects/110509/the-earth-spider-generates-monsters-at-the-mansion-of-lord-m`,
-  `Kuniyoshi, U. ([year]). *[Title]* [Woodblock print]. British Museum, London, England. https://www.britishmuseum.org/collection/object/A_2008-3037-20906`,
-  `Kuniyoshi, U. ([year]). *[Title]* [Woodblock print]. Ashmolean Museum, Oxford, England. https://jameelcentre.ashmolean.org/collection/921/object/12959`,
   `[Author]. ([Year]). *[Page title]*. Annenberg Learner. https://learner.org/?p=2220`,
-
-  // Scribblings on the Storehouse Wall
-  `Kuniyoshi, U. ([year]). *Graffiti on a storehouse wall* [Woodblock print]. Brooklyn Museum, New York, NY, United States. https://www.brooklynmuseum.org/objects/223083`,
-  `[Author]. ([Year]). *Kuniyoshi: Scribblings on the storehouse wall*. Pulitzer Arts Foundation. https://pulitzerarts.org/feature/kuniyoshi-scribblings-on-the-storehouse-wall/`,
+  `Encyclopaedia Britannica. (n.d.). *Nishiki-e*. https://www.britannica.com/art/nishiki-e`,
+  `Encyclopaedia Britannica. (n.d.). *Mizuno Tadakuni*. https://www.britannica.com/print/article/386552`,
   `[Author]. ([Year, Month Day]). [Article title]. *The Japan Times*. https://www.japantimes.co.jp/culture/2010/04/02/arts/getting-round-the-censors-can-make-art-even-more-creative`,
-
-  // Village Sparrows
   `Kuniyoshi, U. ([year]). *[Title]* [Woodblock print]. British Museum, London, England. https://www.britishmuseum.org/collection/object/A_2008-3037-19507`,
   `Kuniyoshi, U. ([year]). *The Yoshiwara sparrows' temporary nest* [Woodblock print]. [Museum, City, Country]. https://artsandculture.google.com/asset/the-yoshiwara-sparrows-temporary-nest-utagawa-kuniyoshi/bQEB0EGGPiNoMw`,
-  `Kuniyoshi, U. ([year]). *[Title]* [Woodblock print]. Fuji Art Museum, Tokyo, Japan. https://www.fujibi.or.jp/en/collection/artwork/09737`,
-
-  // The Amazing Phenomenon of Popular Otsu-e Paintings
   `Kuniyoshi, U. ([year]). *The extraordinary phenomenon of the popular Otsu picture (Tokini Otsue kidai no maremono)* [Woodblock print]. Art Institute of Chicago, Chicago, IL, United States. https://www.artic.edu/artworks/92270/the-extraordinary-phenomenon-of-the-popular-otsu-picture-tokini-otsue-kidai-no-maremono`,
+  `Takeuchi, M. ([1987 or 1989]). Kuniyoshi's Minamoto Raikō and the Earth Spider: Demons and protest in late Tokugawa Japan. *Ars Orientalis, 17*, 5–38.`,
 ]
 
-const plain = (text) => text.replace(/\*/g, '')
-const showDrafts = true // set to false before you publish the site
+// NOT shown and not needed. Cut to keep the page short; kept here in case you want one back.
+// eslint-disable-next-line no-unused-vars
+const unused = [
+  'Nippon.com article on the 1800 ban (covered by Tothill 2018)',
+  'Nichibun paper on enforcement waves (needs lookup, or drop the "waves" sentence)',
+  'Asia Society slideshow on censor seals',
+  'British Museum and Ashmolean records of the Earth Spider print',
+  'Brooklyn Museum and Pulitzer pages on the scribblings print',
+  'Fuji Art Museum page on the sparrows print',
+  'JAANUS Nishiki-e entry, RISD Process and function, MFA Shunshō record',
+]
 
+const showDrafts = false // set to true while you are still filling in entries
+
+const plain = (text) => text.replace(/\*/g, '')
 const sorted = [...references, ...(showDrafts ? toFill : [])].sort((a, b) =>
     plain(a).localeCompare(plain(b), 'en', { sensitivity: 'base' })
 )
@@ -107,11 +95,11 @@ function toParts(text) {
 .sources {
   max-width: 54rem;
   margin: 0 auto;
-  padding: 3rem 1.5rem 5rem;
+  padding: 3rem 1.5rem 4rem;
 }
 
 .sources-intro {
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .sources-intro h1 {
@@ -126,11 +114,11 @@ function toParts(text) {
 
 /* APA hanging indent: first line flush left, the rest indented */
 .ref {
-  margin-bottom: 1.1rem;
+  margin-bottom: 0.85rem;
   padding-left: 2rem;
   text-indent: -2rem;
-  font-size: 0.95rem;
-  line-height: 1.65;
+  font-size: 0.9rem;
+  line-height: 1.6;
   overflow-wrap: anywhere;
 }
 

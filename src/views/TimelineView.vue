@@ -44,13 +44,8 @@ const events = [
   },
   {
     year: '1843',
-    title: 'Reforms end',
-    detail: 'Mizuno Tadakuni is dismissed from office and the reforms end. One reference notes that censorship of prints was tightened further from this year on.',
-  },
-  {
-    year: '1843',
     title: 'The Earth Spider',
-    detail: 'Kuniyoshi’s triptych retells a legend of a sleeping warrior tormented by demons. Viewers read it as a riddle about the shogun and the reforms, and the publisher reportedly tried to recall it.',
+    detail: 'The reforms end this year, when Mizuno Tadakuni is dismissed from office. Kuniyoshi’s triptych retells a legend of a sleeping warrior tormented by demons, and viewers read it as a riddle about the shogun and the reforms. The publisher reportedly tried to recall it. One reference notes that censorship of prints was tightened further from this year on.',
     image: img('earthspider.png'),
     alt: 'Triptych print of warriors and a swarm of monsters',
     focus: '50% 30%',
@@ -232,8 +227,13 @@ h1 {
 /* ---------- The line of events ---------- */
 .scroller {
   overflow-x: auto;
-  scrollbar-width: thin;
-  padding-bottom: 0.75rem;
+  padding-bottom: 0.25rem;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* old Edge */
+}
+
+.scroller::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, newer Edge */
 }
 
 .track {
