@@ -23,7 +23,7 @@ const sections = [
   {
     heading: 'How censorship worked',
     paragraphs: [
-      'Prints were checked before they went on sale. After the Kansei reforms of 1790, every print had to carry the names of its artist and publisher and a small round seal reading kiwame, meaning “examined”. A preliminary drawing was submitted for inspection, and in practice the checking was done by officials chosen by rotation from the publishers’ own guild, so publishers largely policed themselves. In a shop like the one in this 1802 print, every sheet on display was supposed to have passed that check.',
+      'Prints were checked before they went on sale. Under the Kansei reforms, from 1790, prints had to carry a small round seal reading kiwame, meaning “examined”. A preliminary drawing was submitted for inspection, and in practice the checking was done by officials chosen by rotation from the publishers’ own guild, so publishers largely policed themselves. In a shop like the one in this 1802 print, every sheet on display was supposed to have passed that check.',
       'The system leaves a trail on the prints themselves. The seals and their combinations changed over the decades, which is why historians use them to help date a print.',
       'Enforcement came in waves, with crackdowns around 1790–91, 1803–04 and 1842–43.',
     ],
@@ -39,7 +39,7 @@ const sections = [
       'The Tenpō Reforms, led by the senior councillor Mizuno Tadakuni, were the harshest test. In 1842 the government banned prints of beauties, courtesans and actors, which it blamed for encouraging luxury and weakening public morals, and around the same time the self-regulating publishers’ guilds were dissolved. This view of the Yoshiwara, where high-ranking courtesans parade under cherry blossoms, dates from just before the ban and shows the kind of subject it targeted.',
       'The city magistrate urged publishers and artists to make designs that taught loyalty, filial piety and fidelity, especially to women and children, and a new system of closer censorship was introduced in 1842–43.',
       'Artists were punished as well. Kuniyoshi was fined for breaking a short-lived ban on actor prints, and one of his 1843 triptychs earned him mild censure when officials judged it to contain political satire.',
-      'The reforms themselves ended in 1843, but one reference notes that censorship of prints was tightened further from that year on.',
+      'The reforms themselves ended in 1843, and their effect on print publishing was short-lived. Actor prints returned in 1846–47, though they claimed to offer moral lessons in order to appease the censors.',
     ],
     image: {
       src: `${import.meta.env.BASE_URL}images/history-4.jpg`,
